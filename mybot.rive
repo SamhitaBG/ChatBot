@@ -1,0 +1,52 @@
+// mybot.rive
+
+! subroutine getTime
+! subroutine getDate
+! subroutine tellJoke
+! subroutine getWeather
+! subroutine calculate
+
++ what time is it
+- ^getTime
+
++ what is the date
+- ^getDate
+
++ tell me a joke
+- ^tellJoke
+
++ what is the weather like
+- ^getWeather
+
++ calculate * 
+- ^calculate <star>
+
++ who is the prime minister of india
+- The Prime Minister of India is Narendra Modi.
+
++ what is the capital of india
+- The capital of India is New Delhi.
+
++ who is the president of india
+- The President of India is Droupadi Murmu.
+
++ what is the national language of india
+- The national language of India is Hindi.
+
++ what is the currency of india
+- The currency of India is the Indian Rupee (INR).
+
++ who is the founder of india
+- Mahatma Gandhi is often referred to as the Father of the Nation in India.
+
++ who won the last cricket world cup
+- The last ICC Cricket World Cup was won by England in 2019.
+
++ what is the tallest mountain in the world
+- The tallest mountain in the world is Mount Everest.
+
++ what is the capital of france
+- The capital of France is Paris.
+
++ *
+- I'm not sure I understand. Could you rephrase?
